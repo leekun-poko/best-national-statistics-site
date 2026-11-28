@@ -42,11 +42,14 @@ export const populationTrend = [
 ];
 
 // Age structure, October 1, 2024 (thousands of people and share of the total).
+// Four real segments that tile the whole donut: the 65-and-over group (36,243
+// thousand, 29.3%) is split into 65–74 and 75 and over, so the legend and the
+// chart show exactly the same four slices. 65–74 = 36,243 − 20,777 = 15,466.
 export const ageGroups = [
   { group: 'Under 15', people: 13830, share: 11.2, colour: '#d9a441' },
   { group: 'Aged 15–64', people: 73728, share: 59.6, colour: '#24507a' },
-  { group: 'Aged 65 and over', people: 36243, share: 29.3, colour: '#c73e2e' },
-  { group: 'of which 75 and over', people: 20777, share: 16.8, colour: '#7a1f14' },
+  { group: 'Aged 65–74', people: 15466, share: 12.5, colour: '#c73e2e' },
+  { group: 'Aged 75 and over', people: 20777, share: 16.8, colour: '#7a1f14' },
 ];
 
 // Births and deaths in selected years (people, confirmed Vital Statistics figures —

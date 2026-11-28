@@ -42,7 +42,7 @@ export function populationChart(mode) {
 }
 
 export function cover(state) {
-  const age = donut(ageGroups.slice(0, 3), { centreTop: '29.3%', centreBottom: 'are 65 or over' });
+  const age = donut(ageGroups, { centreTop: '29.3%', centreBottom: 'are 65 or over' });
   return `
   <section class="hero">
     <p class="kicker">${esc(meta.edition)}</p>
@@ -99,7 +99,7 @@ export function people(state) {
   <section class="panel">
     <h2>Who lives in Japan, by age — October 1, 2024</h2>
     <div class="split-in">
-      ${donut(ageGroups.slice(0, 3), { centreTop: '29.3%', centreBottom: 'are 65 or over' })}
+      ${donut(ageGroups, { centreTop: '29.3%', centreBottom: 'are 65 or over' })}
       <ul class="legend">${legend}</ul>
     </div>
     ${sourceLine('Statistics Bureau, Population Estimates, October 1, 2024')}
