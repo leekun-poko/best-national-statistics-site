@@ -16,7 +16,7 @@ export const meta = {
 export const headlines = [
   { label: 'Total population', value: '123.80', unit: 'million', note: 'Oct 1, 2024 — down 550,000 in a year, the 14th straight fall', source: 'Population Estimates' },
   { label: 'Aged 65 and over', value: '29.3', unit: '%', note: '36.24 million people — the highest share Japan has ever recorded', source: 'Population Estimates' },
-  { label: 'Births in 2024', value: '686,061', unit: '', note: 'Below 700,000 for the first time since records began in 1899', source: 'Vital Statistics' },
+  { label: 'Births in 2024', value: '686,173', unit: '', note: 'Below 700,000 for the first time since records began in 1899', source: 'Vital Statistics' },
   { label: 'Nominal GDP', value: '$4.19', unit: 'trillion', note: 'Calendar 2024 — the world’s 4th largest economy, 3.8% of world GDP', source: 'National Accounts' },
 ];
 
@@ -49,14 +49,15 @@ export const ageGroups = [
   { group: 'of which 75 and over', people: 20777, share: 16.8, colour: '#7a1f14' },
 ];
 
-// Births and deaths in selected years (people). The gap between the two lines is the
-// natural change of the population — negative every year since 2007.
+// Births and deaths in selected years (people, confirmed Vital Statistics figures —
+// not the provisional monthly overviews, whose 2024 counts differ slightly). The gap
+// between the two lines is the natural change — negative every year since 2007.
 export const birthsDeaths = [
-  { year: 2015, births: 1005721, deaths: 1290444 },
-  { year: 2018, births: 918400, deaths: 1362470 },
-  { year: 2020, births: 840835, deaths: 1372755 },
-  { year: 2022, births: 770759, deaths: 1569050 },
-  { year: 2024, births: 686061, deaths: 1605298 },
+  { year: 2015, births: 1005677, deaths: 1290428 },
+  { year: 2018, births: 918400, deaths: 1362482 },
+  { year: 2020, births: 840835, deaths: 1372648 },
+  { year: 2022, births: 770759, deaths: 1568943 },
+  { year: 2024, births: 686173, deaths: 1605378 },
 ];
 
 // The ten most populous prefectures, 2020 Population Census (people, final figures).
@@ -103,8 +104,8 @@ export const lifeExpectancy = [
 export const peopleFacts = [
   { head: '1.15', text: 'children per woman in 2024 (the total fertility rate) — a record low, down from 1.20 in 2023.' },
   { head: '0.96 / 1.54', text: 'the fertility rate in Tokyo, the lowest of any prefecture, against Okinawa, the highest, at 1.54.' },
-  { head: '485,063', text: 'marriages in 2024, up 2.2% on the year — even as births fell 5.7%.' },
-  { head: '−919,237', text: 'the natural change in 2024: deaths outnumbered births by more than 900,000 for the first time.' },
+  { head: '485,092', text: 'marriages in 2024, up 2.2% on the year — even as births fell 5.7%.' },
+  { head: '−919,205', text: 'the natural change in 2024: deaths outnumbered births by more than 900,000 for the first time.' },
   { head: '39.5%', text: 'of Akita’s population is 65 or over — the highest prefectural share. Tokyo is lowest, at 22.7%.' },
 ];
 
@@ -118,10 +119,10 @@ export const economyFacts = [
 
 // One-line facts for the Land & Life chapter.
 export const landFacts = [
-  { head: '377,975 km²', text: 'of land area, stretched over roughly 3,000 km from Hokkaido to Okinawa.' },
-  { head: '66%', text: 'of the country is forest — one of the highest shares among developed nations.' },
+  { head: '377,976 km²', text: 'of land area, stretched over roughly 3,000 km from Hokkaido to Okinawa.' },
+  { head: '66.4%', text: 'of the country is forest — one of the highest shares among developed nations.' },
   { head: '3,776 m', text: 'Mount Fuji, the highest point in the country — and a volcano the national survey still watches.' },
-  { head: '55.71 million', text: 'households in 2020, averaging 2.21 people; 38.1% are a person living alone.' },
+  { head: '55.71 million', text: 'households in 2020, averaging 2.21 people; 38.0% are a person living alone.' },
   { head: '59.1%', text: 'of high-school graduates went on to university in 2024 — the highest rate ever recorded.' },
   { head: '36.87 million', text: 'international visitors arrived in 2024, the most in a single year on record.' },
   { head: '3.77 million', text: 'foreign residents were living in Japan at the end of 2024 — also a record.' },
@@ -134,13 +135,13 @@ export const sources = [
   { publisher: 'Statistics Bureau of Japan', survey: 'Population Estimates', period: 'As of October 1, 2024', covers: 'Total population, age groups, prefectural ageing shares' },
   { publisher: 'Statistics Bureau of Japan', survey: 'Population Census', period: '1920–2020, every five years', covers: 'Long-run population, prefectural population, households' },
   { publisher: 'Ministry of Health, Labour and Welfare', survey: 'Vital Statistics', period: 'Calendar 2024', covers: 'Births, deaths, marriages, fertility rate' },
-  { publisher: 'Ministry of Health, Labour and Welfare', survey: 'Abridged Life Tables', period: '2024 (with 1970–2010 complete tables)', covers: 'Life expectancy at birth, men and women' },
+  { publisher: 'Ministry of Health, Labour and Welfare', survey: 'Abridged Life Tables', period: 'Complete tables 1970–2010; abridged table 2024', covers: 'Life expectancy at birth, men and women' },
   { publisher: 'Cabinet Office', survey: 'National Accounts — International Comparison of GDP', period: 'Calendar 2024', covers: 'Nominal GDP, world rank and share, peer economies' },
   { publisher: 'Statistics Bureau of Japan', survey: 'Labour Force Survey', period: '2024 annual average', covers: 'Employment, labour force, unemployment rate' },
   { publisher: 'Ministry of Health, Labour and Welfare', survey: 'Employment Referrals for General Workers', period: '2024 annual average', covers: 'Job openings-to-applicants ratio' },
   { publisher: 'Statistics Bureau of Japan', survey: 'Consumer Price Index', period: '2024 annual average', covers: 'Inflation, all items' },
   { publisher: 'Geospatial Information Authority of Japan', survey: 'National Land Area Survey', period: '2024', covers: 'Land area of Japan' },
-  { publisher: 'Forestry Agency', survey: 'Forest Resources Status Survey', period: 'Latest published', covers: 'Forest share of land area' },
+  { publisher: 'Forestry Agency', survey: 'Forest Resources Status Survey', period: 'As of March 31, 2022', covers: 'Forest share of land area' },
   { publisher: 'Ministry of Education, Culture, Sports, Science and Technology', survey: 'School Basic Survey', period: '2024', covers: 'University advancement rate' },
   { publisher: 'Japan National Tourism Organization', survey: 'Visitor Arrivals', period: 'Calendar 2024', covers: 'International visitors to Japan' },
   { publisher: 'Immigration Services Agency', survey: 'Foreign Resident Statistics', period: 'End of 2024', covers: 'Foreign residents living in Japan' },

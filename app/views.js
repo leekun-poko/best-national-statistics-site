@@ -94,7 +94,7 @@ export function people(state) {
     <h1>People</h1>
     <p class="lead">123.80 million people, getting older and fewer. The population has
     fallen for fourteen straight years, and in 2024 deaths outnumbered births by a record
-    919,237.</p>
+    919,205.</p>
   </section>
   <section class="panel">
     <h2>Who lives in Japan, by age — October 1, 2024</h2>
@@ -109,7 +109,7 @@ export function people(state) {
     <p class="chart-legend"><span class="swatch gold"></span>Births&nbsp;&nbsp;<span class="swatch red"></span>Deaths</p>
     ${groupedColumns(birthsDeaths.map((r) => ({ year: r.year, a: r.births, b: r.deaths })))}
     <p>Births fell below 700,000 in 2024 for the first time since records began in 1899.
-    Deaths reached 1,605,298, the most ever recorded.</p>
+    Deaths reached 1,605,378, the most ever recorded.</p>
     ${sourceLine('Ministry of Health, Labour and Welfare, Vital Statistics 2024')}
   </section>
   ${factList(peopleFacts)}
@@ -181,7 +181,7 @@ export function land() {
   ${factList(landFacts)}
   <section class="panel">
     <h2>How the land shapes the numbers</h2>
-    <p>Only about a third of Japan’s 377,975 km² is flat enough to build on easily, and
+    <p>Only about a third of Japan’s 377,976 km² is flat enough to build on easily, and
     two-thirds is forest. That is why the population is so concentrated: the prefecture
     chart in the People chapter is, in effect, a map of the flat land. It is also why a
     national average can mislead — a figure for “Japan” usually describes the crowded
